@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Oshiya Brahmbhatt</title>
+<meta name="description" content="Oshiya Brahmbhatt, computer science student at York University (Lassonde). AI/ML, full-stack and cloud. Open to co-op, internship and new-grad roles.">
+<meta property="og:title" content="Oshiya Brahmbhatt">
+<meta property="og:description" content="CS at York University. Building across AI/ML, full-stack and cloud.">
+<meta property="og:image" content="assets/hero.jpg">
+<script>
+  // Set theme before paint to avoid a flash.
+  (function () {
+    var t = null;
+    try { t = localStorage.getItem('theme'); } catch (e) {}
+    if (t !== 'light' && t !== 'dark') {
+      t = window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
+    }
+    document.documentElement.setAttribute('data-theme', t);
+  })();
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:ital,wght@0,400;0,500;0,600;1,400&family=Rozha+One&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<canvas id="sky" aria-hidden="true"></canvas>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="nav">
+  <a class="nav-name" href="#top">Oshiya</a>
+  <nav aria-label="Sections">
+    <ul>
+      <li><a href="#work">Work</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#community">Community</a></li>
+      <li><a href="#court">Off the court</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+  <button class="theme-toggle" type="button" aria-label="Switch to light theme">
+    <span class="toggle-track" aria-hidden="true"><span class="toggle-knob"></span></span>
+    <span class="toggle-text">Light</span>
+  </button>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="hero-text">
+      <h1 class="name"><span>Oshiya</span> <span>Brahmbhatt</span></h1>
+      <p class="lede">Computer science at York University's Lassonde School of Engineering. I build across AI/ML, full-stack and cloud, and I'm open to co-op, internship and new-grad roles.</p>
+      <div class="actions">
+        <a class="btn btn-solid spark" href="resume.pdf">Resume</a>
+        <a class="btn spark" href="https://github.com/oshiya0404" rel="noopener">GitHub</a>
+        <a class="btn spark" href="https://www.linkedin.com/in/oshiya/" rel="noopener">LinkedIn</a>
+        <a class="btn spark" href="mailto:oshiya0404@gmail.com">Email</a>
+      </div>
+    </div>
+    <figure class="hero-photo">
+      <img src="assets/hero.jpg" alt="Oshiya in a maroon Lassonde shirt adjusting a probe station in a York University lab" width="1600" height="1067">
+    </figure>
+  </section>
+
+  <section class="section" id="work" aria-labelledby="work-h">
+    <h2 id="work-h">Work</h2>
+    <ol class="timeline">
+      <li>
+        <p class="when">Jun – Sep 2026</p>
+        <div>
+          <h3>Software Engineer Intern, Pheneex Solutions</h3>
+          <p>Prepared datasets and evaluated machine learning models for AI product features. Rebuilt the company website from Figma designs in Next.js, React, TypeScript and Tailwind CSS.</p>
+        </div>
+      </li>
+      <li>
+        <p class="when">Jul – Sep 2025</p>
+        <div>
+          <h3>Marketing &amp; UI/UX Intern, Expitch at BEST Lab</h3>
+          <p>Ran user interviews and usability tests for an early-stage pitch-creation startup and turned the feedback into product requirements.</p>
+        </div>
+      </li>
+      <li>
+        <p class="when">Sep 2023 – Apr 2024</p>
+        <div>
+          <h3>Applications Programmer Analyst Co-op, Government of Ontario</h3>
+          <p>Worked on two enterprise systems, ARMS and RAISE. Shipped three production releases with AngularJS and Oracle SQL, and added English/French localization.</p>
+        </div>
+      </li>
+    </ol>
+  </section>
+
+  <section class="section" id="projects" aria-labelledby="projects-h">
+    <h2 id="projects-h">Projects</h2>
+
+    <article class="project spark-area">
+      <div class="project-stat">
+        <p class="big">0.971</p>
+        <p class="small">recall on held-out test data</p>
+      </div>
+      <div class="project-body">
+        <h3><a class="spark" href="https://github.com/oshiya0404/lung-cancer-risk-prediction" rel="noopener">Lung cancer risk prediction</a></h3>
+        <p>Compared six models, from logistic regression to TabNet and FT-Transformer, on 5,000 patient records. We tuned every model for high recall so that fewer at-risk patients are missed. Logistic regression came out on top (ROC-AUC 0.933) and powers a Streamlit app for exploring predictions.</p>
+        <p class="tags">Python, scikit-learn, XGBoost, PyTorch, Streamlit. Team of five, EECS 3404.</p>
+      </div>
+    </article>
+
+    <article class="project spark-area">
+      <div class="project-stat">
+        <p class="big">JWT</p>
+        <p class="small">auth and user management, my part</p>
+      </div>
+      <div class="project-body">
+        <h3><a class="spark" href="https://github.com/oshiya0404/WattWheels" rel="noopener">WattWheels</a></h3>
+        <p>A full-stack e-commerce site with a product catalog, cart, orders, reviews and an admin dashboard. I built registration, login and user management, and the token-based auth the rest of the API relies on.</p>
+        <p class="tags">Node.js, Express, REST, MVC, Postman. Team of four, EECS 4413.</p>
+      </div>
+    </article>
+
+    <article class="project spark-area">
+      <div class="project-stat">
+        <p class="big">90 min</p>
+        <p class="small">from idea to working demo</p>
+      </div>
+      <div class="project-body">
+        <h3><a class="spark" href="https://reel-course-genie.lovable.app" rel="noopener">Scroll Learning</a></h3>
+        <p>Turns course PDFs and slides into short narrated video reels: one model splits the material into topics, another writes short scripts, then narration and visuals are stitched into a video. Built at the Lovable x Roam hackathon.</p>
+        <p class="tags">Lovable, LLMs, text-to-speech, Supabase. Team of three.</p>
+      </div>
+    </article>
+  </section>
+
+  <section class="section" id="community" aria-labelledby="community-h">
+    <h2 id="community-h">Community</h2>
+    <div class="community">
+      <div class="lead-role">
+        <h3>Lead Student Ambassador, Lassonde</h3>
+        <p class="when">2026 – 27</p>
+        <p>I help run Lassonde's large events, like open houses and Fall Campus Day, and keep the event organizers and the volunteer team in sync. I was asked to step up after WeekZero.</p>
+      </div>
+      <div class="gallery">
+        <img src="assets/lab-1.jpg" alt="Oshiya working at a probe station in a Lassonde lab" loading="lazy" width="1600" height="1067">
+        <img src="assets/lab-2.jpg" alt="Oshiya in a cleanroom gown explaining a deposition system" loading="lazy" width="1600" height="1067">
+        <img src="assets/lab-3.jpg" alt="Oshiya in a cleanroom gown beside lab equipment" loading="lazy" width="1600" height="1067">
+      </div>
+    </div>
+
+    <ul class="roles">
+      <li>
+        <h3>AWS Cloud Club at York</h3>
+        <p>Senior Advisor and Event Management Lead. Ran six or seven hands-on workshops on AWS, Git and CI/CD for 100+ students. AWS Student Builder Group core team badge.</p>
+      </li>
+      <li>
+        <h3>UNHack mentor</h3>
+        <p>Helped teams debug and shape their projects across mentoring shifts at a 900+ participant hackathon.</p>
+      </li>
+      <li>
+        <h3>Before that</h3>
+        <p>Events Director for the Indian Culture Association, Webmaster and Programming Lead for the York Engineering Competition, and VP Promotions for Lassonde orientation week, which sold out.</p>
+      </li>
+    </ul>
+  </section>
+
+  <section class="section" id="court" aria-labelledby="court-h">
+    <h2 id="court-h">Off the court</h2>
+    <div class="court">
+      <div class="card spark-area" aria-hidden="true">
+        <svg class="card-court" viewBox="0 0 200 120" preserveAspectRatio="none">
+          <rect x="4" y="4" width="192" height="112" rx="2"/>
+          <line x1="100" y1="4" x2="100" y2="116"/>
+          <circle cx="100" cy="60" r="18"/>
+          <path d="M4 34 h34 v52 h-34"/>
+          <path d="M196 34 h-34 v52 h34"/>
+        </svg>
+        <p class="card-c">C</p>
+        <p class="card-name">Brahmbhatt</p>
+      </div>
+      <div class="court-text">
+        <p>Before code, it was basketball. I played at the national level in India and was Sports Captain at Billabong High International School.</p>
+        <p>The habits carried over: show up for practice, call the play, and make sure everyone on the team knows where they need to be.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section contact" id="contact" aria-labelledby="contact-h">
+    <h2 id="contact-h">Say hello</h2>
+    <p>Hiring for a co-op, internship or new-grad role, or running an event that needs a hand? Email me.</p>
+    <p><a class="mail spark" href="mailto:oshiya0404@gmail.com">oshiya0404<wbr>@gmail.com</a></p>
+  </section>
+</main>
+
+<footer class="foot">
+  <p>Oshiya Brahmbhatt, Toronto</p>
+  <p><a href="https://github.com/oshiya0404" rel="noopener">GitHub</a> <a href="https://www.linkedin.com/in/oshiya/" rel="noopener">LinkedIn</a></p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
