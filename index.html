@@ -1,17 +1,13 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Oshiya Brahmbhatt</title>
-<meta name="description" content="Oshiya Brahmbhatt, computer science student at York University (Lassonde). AI/ML, full-stack and cloud. Open to co-op, internship and new-grad roles.">
-<meta property="og:title" content="Oshiya Brahmbhatt">
-<meta property="og:description" content="CS at York University. Building across AI/ML, full-stack and cloud.">
-<meta property="og:image" content="assets/hero.jpg">
+<title>Oshiya Brahmbhatt · Computer Science, York University</title>
+<meta name="description" content="Oshiya Brahmbhatt: Lead Student Ambassador at Lassonde, Computer Science at York University. AI/ML, full-stack, cloud and marketing design. Open to co-op, internship and new-grad roles.">
 <script>
-  // Set theme before paint to avoid a flash.
   (function () {
-    var t = null;
+    var t;
     try { t = localStorage.getItem('theme'); } catch (e) {}
     if (t !== 'light' && t !== 'dark') {
       t = window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
@@ -21,177 +17,413 @@
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:ital,wght@0,400;0,500;0,600;1,400&family=Rozha+One&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 24 24%22%3E%3Ccircle cx=%2212%22 cy=%2212%22 r=%2211%22 fill=%22%23ff7a1a%22/%3E%3Cpath d=%22M1 12h22M12 1v22M4.6 4.6c3.6 3 3.6 11.8 0 14.8M19.4 4.6c-3.6 3-3.6 11.8 0 14.8%22 stroke=%22%23160a00%22 stroke-width=%221.4%22 fill=%22none%22/%3E%3C/svg%3E">
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-<canvas id="sky" aria-hidden="true"></canvas>
 <a class="skip" href="#main">Skip to content</a>
+<canvas id="sky" aria-hidden="true"></canvas>
 
 <header class="nav">
-  <a class="nav-name" href="#top">Oshiya</a>
+  <a class="brand" href="#top" aria-label="Oshiya Brahmbhatt, back to top">
+    <svg class="brand-ball" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10.5"/><path d="M1.5 12h21M12 1.5v21M4.6 4.6c3.6 3 3.6 11.8 0 14.8M19.4 4.6c-3.6 3-3.6 11.8 0 14.8"/></svg>
+    <span>Oshiya</span>
+  </a>
   <nav aria-label="Sections">
-    <ul>
-      <li><a href="#work">Work</a></li>
+    <ul class="nav-links">
+      <li><a href="#experience">Experience</a></li>
       <li><a href="#projects">Projects</a></li>
       <li><a href="#community">Community</a></li>
-      <li><a href="#court">Off the court</a></li>
+      <li><a href="#design">Design</a></li>
+      <li><a href="#off-court">Off the court</a></li>
       <li><a href="#contact">Contact</a></li>
     </ul>
   </nav>
-  <button class="theme-toggle" type="button" aria-label="Switch to light theme">
-    <span class="toggle-track" aria-hidden="true"><span class="toggle-knob"></span></span>
-    <span class="toggle-text">Light</span>
-  </button>
+  <div class="nav-right">
+    <div class="shotclock" aria-hidden="true" title="Shot clock: how far down the page you are">
+      <span class="sc-q" id="scQ">Q1</span><span class="sc-num" id="scNum">24</span>
+    </div>
+    <button class="theme-toggle" type="button" aria-label="Switch to light theme">
+      <span class="tt-track"><span class="tt-knob"></span></span>
+      <span class="tt-text">Light</span>
+    </button>
+  </div>
 </header>
 
 <main id="main">
-  <section class="hero" id="top">
+
+  <!-- HERO -->
+  <section class="hero" id="top" data-bot="hero">
+    <svg class="court-art court-center" viewBox="0 0 600 600" aria-hidden="true">
+      <circle cx="300" cy="300" r="290"/><circle cx="300" cy="300" r="120"/><line x1="0" y1="300" x2="600" y2="300"/>
+    </svg>
     <div class="hero-text">
-      <h1 class="name"><span>Oshiya</span> <span>Brahmbhatt</span></h1>
-      <p class="lede">Computer science at York University's Lassonde School of Engineering. I build across AI/ML, full-stack and cloud, and I'm open to co-op, internship and new-grad roles.</p>
-      <div class="actions">
-        <a class="btn btn-solid spark" href="resume.pdf">Resume</a>
-        <a class="btn spark" href="https://github.com/oshiya0404" rel="noopener">GitHub</a>
-        <a class="btn spark" href="https://www.linkedin.com/in/oshiya/" rel="noopener">LinkedIn</a>
-        <a class="btn spark" href="mailto:oshiya0404@gmail.com">Email</a>
+      <p class="hero-hi">Hi, I'm</p>
+      <h1 class="hero-name">Oshiya<br>Brahmbhatt</h1>
+      <p class="hero-intro">Lead Student Ambassador at Lassonde. Computer Science grad-to-be with a marketing certificate on the side: I build the product <em>and</em> pitch it.</p>
+      <p class="edu-line"><span>York University</span><span>B.Sc. (Hons.) Computer Science + Professional Marketing Certificate</span><span>Ontario Scholar</span></p>
+      <p class="hero-open"><span class="dot dot-g" aria-hidden="true"></span>Open to co-op, internship and new-grad roles.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="resume.pdf">Resume</a>
+        <a class="btn" href="https://github.com/oshiya0404" target="_blank" rel="noopener">GitHub</a>
+        <a class="btn" href="https://www.linkedin.com/in/oshiya/" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="btn" href="mailto:oshiya0404@gmail.com">Email</a>
       </div>
     </div>
-    <figure class="hero-photo">
-      <img src="assets/hero.jpg" alt="Oshiya in a maroon Lassonde shirt adjusting a probe station in a York University lab" width="1600" height="1067">
+    <figure class="hero-photo" id="anchor-hero">
+      <div class="photo-ring">
+        <img src="hero.jpg" alt="Oshiya Brahmbhatt smiling, wearing a brown corduroy jacket" width="778" height="854">
+      </div>
+      <figcaption>Toronto, mostly at Lassonde.</figcaption>
     </figure>
   </section>
 
-  <section class="section" id="work" aria-labelledby="work-h">
-    <h2 id="work-h">Work</h2>
-    <ol class="timeline">
-      <li>
-        <p class="when">Jun – Sep 2026</p>
-        <div>
-          <h3>Software Engineer Intern, Pheneex Solutions</h3>
-          <p>Prepared datasets and evaluated machine learning models for AI product features. Rebuilt the company website from Figma designs in Next.js, React, TypeScript and Tailwind CSS.</p>
-        </div>
-      </li>
-      <li>
-        <p class="when">Jul – Sep 2025</p>
-        <div>
-          <h3>Marketing &amp; UI/UX Intern, Expitch at BEST Lab</h3>
-          <p>Ran user interviews and usability tests for an early-stage pitch-creation startup and turned the feedback into product requirements.</p>
-        </div>
-      </li>
-      <li>
-        <p class="when">Sep 2023 – Apr 2024</p>
-        <div>
-          <h3>Applications Programmer Analyst Co-op, Government of Ontario</h3>
-          <p>Worked on two enterprise systems, ARMS and RAISE. Shipped three production releases with AngularJS and Oracle SQL, and added English/French localization.</p>
-        </div>
-      </li>
-    </ol>
-  </section>
-
-  <section class="section" id="projects" aria-labelledby="projects-h">
-    <h2 id="projects-h">Projects</h2>
-
-    <article class="project spark-area">
-      <div class="project-stat">
-        <p class="big">0.971</p>
-        <p class="small">recall on held-out test data</p>
-      </div>
-      <div class="project-body">
-        <h3><a class="spark" href="https://github.com/oshiya0404/lung-cancer-risk-prediction" rel="noopener">Lung cancer risk prediction</a></h3>
-        <p>Compared six models, from logistic regression to TabNet and FT-Transformer, on 5,000 patient records. We tuned every model for high recall so that fewer at-risk patients are missed. Logistic regression came out on top (ROC-AUC 0.933) and powers a Streamlit app for exploring predictions.</p>
-        <p class="tags">Python, scikit-learn, XGBoost, PyTorch, Streamlit. Team of five, EECS 3404.</p>
-      </div>
-    </article>
-
-    <article class="project spark-area">
-      <div class="project-stat">
-        <p class="big">JWT</p>
-        <p class="small">auth and user management, my part</p>
-      </div>
-      <div class="project-body">
-        <h3><a class="spark" href="https://github.com/oshiya0404/WattWheels" rel="noopener">WattWheels</a></h3>
-        <p>A full-stack e-commerce site with a product catalog, cart, orders, reviews and an admin dashboard. I built registration, login and user management, and the token-based auth the rest of the API relies on.</p>
-        <p class="tags">Node.js, Express, REST, MVC, Postman. Team of four, EECS 4413.</p>
-      </div>
-    </article>
-
-    <article class="project spark-area">
-      <div class="project-stat">
-        <p class="big">90 min</p>
-        <p class="small">from idea to working demo</p>
-      </div>
-      <div class="project-body">
-        <h3><a class="spark" href="https://reel-course-genie.lovable.app" rel="noopener">Scroll Learning</a></h3>
-        <p>Turns course PDFs and slides into short narrated video reels: one model splits the material into topics, another writes short scripts, then narration and visuals are stitched into a video. Built at the Lovable x Roam hackathon.</p>
-        <p class="tags">Lovable, LLMs, text-to-speech, Supabase. Team of three.</p>
-      </div>
-    </article>
-  </section>
-
-  <section class="section" id="community" aria-labelledby="community-h">
-    <h2 id="community-h">Community</h2>
-    <div class="community">
-      <div class="lead-role">
-        <h3>Lead Student Ambassador, Lassonde</h3>
-        <p class="when">2026 – 27</p>
-        <p>I help run Lassonde's large events, like open houses and Fall Campus Day, and keep the event organizers and the volunteer team in sync. I was asked to step up after WeekZero.</p>
-      </div>
-      <div class="gallery">
-        <img src="assets/lab-1.jpg" alt="Oshiya working at a probe station in a Lassonde lab" loading="lazy" width="1600" height="1067">
-        <img src="assets/lab-2.jpg" alt="Oshiya in a cleanroom gown explaining a deposition system" loading="lazy" width="1600" height="1067">
-        <img src="assets/lab-3.jpg" alt="Oshiya in a cleanroom gown beside lab equipment" loading="lazy" width="1600" height="1067">
-      </div>
+  <!-- EXPERIENCE -->
+  <section class="section" id="experience" data-bot="experience" aria-labelledby="exp-h">
+    <svg class="court-art court-key" viewBox="0 0 400 500" aria-hidden="true">
+      <rect x="110" y="0" width="180" height="300"/><circle cx="200" cy="300" r="90"/><path d="M10 0v140a190 190 0 0 0 380 0V0"/>
+    </svg>
+    <div class="section-head">
+      <h2 id="exp-h"><span class="h-anchor">Relevant experience</span></h2>
+      <p class="section-sub">Tap a card to flip it.</p>
     </div>
+    <div class="cards">
 
-    <ul class="roles">
-      <li>
-        <h3>AWS Cloud Club at York</h3>
-        <p>Senior Advisor and Event Management Lead. Ran six or seven hands-on workshops on AWS, Git and CI/CD for 100+ students. AWS Student Builder Group core team badge.</p>
-      </li>
-      <li>
-        <h3>UNHack mentor</h3>
-        <p>Helped teams debug and shape their projects across mentoring shifts at a 900+ participant hackathon.</p>
-      </li>
-      <li>
-        <h3>Before that</h3>
-        <p>Events Director for the Indian Culture Association, Webmaster and Programming Lead for the York Engineering Competition, and VP Promotions for Lassonde orientation week, which sold out.</p>
-      </li>
-    </ul>
-  </section>
+      <button class="card" type="button" aria-pressed="false">
+        <span class="card-inner">
+          <span class="face front">
+            <span class="card-top"><img class="logo" src="logo-pheneex.png" alt="" width="56" height="56"><span class="card-dates">Jun – Sep 2026</span></span>
+            <span class="card-role">Software Engineer Intern</span>
+            <span class="card-org">Pheneex Solutions Inc.</span>
+            <span class="card-stat">ML model evaluation and a full website rebuild</span>
+            <span class="card-hint">Flip</span>
+          </span>
+          <span class="face back">
+            <span class="back-title">At Pheneex</span>
+            <span class="back-list">
+              <span>Prepared datasets and evaluated ML models, comparing results to guide improvements for AI product use cases.</span>
+              <span>Rebuilt the company website from Figma as responsive Next.js, React, TypeScript and Tailwind components.</span>
+              <span>Worked with internal teams and clients to turn business needs into technical requirements.</span>
+            </span>
+            <span class="chips"><span>Next.js</span><span>React</span><span>TypeScript</span><span>Tailwind</span><span>Python</span></span>
+          </span>
+        </span>
+      </button>
 
-  <section class="section" id="court" aria-labelledby="court-h">
-    <h2 id="court-h">Off the court</h2>
-    <div class="court">
-      <div class="card spark-area" aria-hidden="true">
-        <svg class="card-court" viewBox="0 0 200 120" preserveAspectRatio="none">
-          <rect x="4" y="4" width="192" height="112" rx="2"/>
-          <line x1="100" y1="4" x2="100" y2="116"/>
-          <circle cx="100" cy="60" r="18"/>
-          <path d="M4 34 h34 v52 h-34"/>
-          <path d="M196 34 h-34 v52 h34"/>
-        </svg>
-        <p class="card-c">C</p>
-        <p class="card-name">Brahmbhatt</p>
-      </div>
-      <div class="court-text">
-        <p>Before code, it was basketball. I played at the national level in India and was Sports Captain at Billabong High International School.</p>
-        <p>The habits carried over: show up for practice, call the play, and make sure everyone on the team knows where they need to be.</p>
-      </div>
+      <button class="card" type="button" aria-pressed="false">
+        <span class="card-inner">
+          <span class="face front">
+            <span class="card-top"><img class="logo" src="logo-aws.png" alt="" width="56" height="56"><span class="card-dates">Sep 2025 – now</span></span>
+            <span class="card-role">Senior Advisor &amp; Event Management Lead</span>
+            <span class="card-org">AWS Cloud Club at York</span>
+            <span class="card-stat">6–7 workshops for 100+ students</span>
+            <span class="card-hint">Flip</span>
+          </span>
+          <span class="face back">
+            <span class="back-title">At AWS Cloud Club</span>
+            <span class="back-list">
+              <span>Led hands-on workshops on AWS, Git and GitHub, CI/CD and backend development.</span>
+              <span>Coordinated speakers, labs and project-based events with the exec team.</span>
+              <span>Earned the AWS Student Builder Group Core Team badge.</span>
+            </span>
+            <span class="chips"><span>AWS S3</span><span>IAM</span><span>Git</span><span>CI/CD</span></span>
+          </span>
+        </span>
+      </button>
+
+      <button class="card" type="button" aria-pressed="false">
+        <span class="card-inner">
+          <span class="face front">
+            <span class="card-top"><img class="logo logo-wide" src="logo-expitch.png" alt="" width="72" height="58"><span class="card-dates">Jul – Sep 2025</span></span>
+            <span class="card-role">Marketing &amp; UI/UX Intern</span>
+            <span class="card-org">Expitch, BEST Lab</span>
+            <span class="card-stat">User interviews turned into product requirements</span>
+            <span class="card-hint">Flip</span>
+          </span>
+          <span class="face back">
+            <span class="back-title">At Expitch</span>
+            <span class="back-list">
+              <span>Ran user interviews and usability tests, then turned the feedback into product requirements.</span>
+              <span>Led content and social outreach for the startup's early launch.</span>
+              <span>Helped shape branding and UI/UX plans in Figma.</span>
+            </span>
+            <span class="chips"><span>Figma</span><span>User research</span><span>Canva</span></span>
+          </span>
+        </span>
+      </button>
+
+      <button class="card" type="button" aria-pressed="false">
+        <span class="card-inner">
+          <span class="face front">
+            <span class="card-top"><img class="logo" src="logo-ontario.png" alt="" width="56" height="56"><span class="card-dates">Sep 2023 – Apr 2024</span></span>
+            <span class="card-role">Applications Programmer Analyst, Co-op</span>
+            <span class="card-org">Government of Ontario</span>
+            <span class="card-stat">3 production releases, 40+ tickets closed</span>
+            <span class="card-hint">Flip</span>
+          </span>
+          <span class="face back">
+            <span class="back-title">At the Government of Ontario</span>
+            <span class="back-list">
+              <span>Shipped enhancements to ARMS and RAISE across three production releases.</span>
+              <span>Built bilingual English and French features with AngularJS, Oracle SQL and REST APIs.</span>
+              <span>Ran stand-ups, triaged 40+ Jira and SharePoint tickets and documented in Confluence.</span>
+            </span>
+            <span class="chips"><span>AngularJS</span><span>Oracle SQL</span><span>PL/SQL</span><span>Jira</span></span>
+          </span>
+        </span>
+      </button>
+
     </div>
   </section>
 
-  <section class="section contact" id="contact" aria-labelledby="contact-h">
-    <h2 id="contact-h">Say hello</h2>
-    <p>Hiring for a co-op, internship or new-grad role, or running an event that needs a hand? Email me.</p>
-    <p><a class="mail spark" href="mailto:oshiya0404@gmail.com">oshiya0404<wbr>@gmail.com</a></p>
+  <!-- PROJECTS -->
+  <section class="section" id="projects" data-bot="projects" aria-labelledby="proj-h">
+    <div class="section-head">
+      <h2 id="proj-h"><span class="h-anchor">Projects</span></h2>
+      <p class="section-sub">Finished builds only. Open one for the full story.</p>
+    </div>
+
+    <div class="proj-grid">
+      <!-- Lung cancer: ML vs DL -->
+      <button class="ptile ptile-wide" type="button" data-proj="ml">
+        <span class="ptile-viz viz-race" aria-hidden="true">
+          <span class="race-title">Test recall, all six models <em>(axis starts at 0.94)</em></span>
+          <span class="race" id="raceBars"></span>
+        </span>
+        <span class="ptile-text">
+          <span class="ptile-tag">EECS 3404 · team of 5</span>
+          <span class="ptile-name">ML vs DL: which model catches lung-cancer risk best?</span>
+          <span class="ptile-sum">3 classical vs 3 deep-learning models, 5,000 records. The simplest one won.</span>
+          <span class="ptile-open">Open case study</span>
+        </span>
+      </button>
+
+      <!-- WattWheels -->
+      <button class="ptile" type="button" data-proj="ww">
+        <span class="ptile-viz viz-jwt" aria-hidden="true">
+          <svg viewBox="0 0 320 170">
+            <rect class="j-box" x="8" y="20" width="96" height="128" rx="10"/>
+            <text class="j-lbl" x="56" y="40" text-anchor="middle">Store</text>
+            <rect class="j-field" x="20" y="52" width="72" height="12" rx="3"/>
+            <rect class="j-field" x="20" y="70" width="72" height="12" rx="3"/>
+            <rect class="j-btn" x="20" y="90" width="72" height="16" rx="8"/>
+            <text class="j-small" x="56" y="101" text-anchor="middle">Log in</text>
+            <g class="j-cart"><rect x="20" y="116" width="72" height="22" rx="5"/><text class="j-small" x="56" y="131" text-anchor="middle">Cart: 2 items</text></g>
+            <rect class="j-box" x="216" y="20" width="96" height="128" rx="10"/>
+            <text class="j-lbl" x="264" y="40" text-anchor="middle">API</text>
+            <text class="j-mono" x="226" y="64">/users/login</text>
+            <text class="j-mono" x="226" y="84">verify JWT</text>
+            <text class="j-mono" x="226" y="104">/cart</text>
+            <path class="j-wire" d="M104 60H216M104 84H216M104 126H216"/>
+            <g class="j-pkt p1"><rect x="-22" y="-8" width="44" height="16" rx="8"/><text class="j-small" text-anchor="middle" y="4">login</text></g>
+            <g class="j-pkt p2"><rect x="-22" y="-8" width="44" height="16" rx="8"/><text class="j-small" text-anchor="middle" y="4">token</text></g>
+            <g class="j-pkt p3"><rect x="-26" y="-8" width="52" height="16" rx="8"/><text class="j-small" text-anchor="middle" y="4">Bearer</text></g>
+          </svg>
+        </span>
+        <span class="ptile-text">
+          <span class="ptile-tag">EECS 4413 · team of 4</span>
+          <span class="ptile-name">WattWheels</span>
+          <span class="ptile-sum">E-commerce for electric rides. She built the JWT auth that guards every cart.</span>
+          <span class="ptile-open">Open case study</span>
+        </span>
+      </button>
+
+      <!-- In the works -->
+      <div class="ptile ptile-next">
+        <span class="ptile-viz viz-next" aria-hidden="true">
+          <svg viewBox="0 0 200 120"><path class="nx-arc" d="M20 110a80 80 0 0 1 160 0"/><circle class="nx-ball" cx="100" cy="30" r="12"/><path class="nx-path" d="M30 100Q70 0 100 30"/></svg>
+        </span>
+        <span class="ptile-text">
+          <span class="ptile-tag">In the works</span>
+          <span class="ptile-name">Next build loading</span>
+          <span class="ptile-sum">On the court now. Goes up when it ships.</span>
+        </span>
+      </div>
+    </div>
+
+    <h3 class="sub-h">Smaller builds</h3>
+    <div class="mini-grid">
+      <button class="ptile ptile-mini" type="button" data-proj="pp">
+        <span class="ptile-viz viz-phone" aria-hidden="true">
+          <span class="pp-phone">
+            <span class="pp-avatar"><span></span></span>
+            <span class="pp-btns"><span>Camera</span><span>Gallery</span></span>
+          </span>
+        </span>
+        <span class="ptile-text">
+          <span class="ptile-name">Profile Picture Updater</span>
+          <span class="ptile-sum">Android (Java): new profile photo from camera or gallery.</span>
+        </span>
+      </button>
+    </div>
+  </section>
+
+  <!-- COMMUNITY -->
+  <section class="section" id="community" data-bot="community" aria-labelledby="com-h">
+    <svg class="court-art court-arc" viewBox="0 0 500 300" aria-hidden="true">
+      <path d="M20 300V180a230 230 0 0 1 460 0v120"/><line x1="0" y1="2" x2="500" y2="2"/>
+    </svg>
+    <div class="section-head">
+      <h2 id="com-h"><span class="h-anchor">Community &amp; leadership</span></h2>
+      <p class="section-sub">Teams she plays for off the keyboard. Open one for photos.</p>
+    </div>
+    <div class="club-grid" id="clubGrid"></div>
+
+    <div class="giving">
+      <h3 class="sub-h">Giving back</h3>
+      <div class="giving-grid">
+        <figure class="give-card">
+          <img src="community-outreach-1.jpg" alt="Oshiya in a red shirt running a hands-on science activity with kids at a table" loading="lazy">
+          <figcaption><strong>Science Rendezvous, YorkU Markham.</strong> Hands-on science with kids.</figcaption>
+        </figure>
+        <div class="give-text">
+          <p><strong>Rotary Club member, India (2017–2019).</strong> Free classes for underprivileged kids; visits to old-age homes, army bases and schools.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- DESIGN & MARKETING -->
+  <section class="section" id="design" data-bot="design" aria-labelledby="des-h">
+    <div class="section-head">
+      <h2 id="des-h"><span class="h-anchor">Design &amp; marketing</span></h2>
+      <p class="section-sub">Posters and posts she designed. Click one for the story.</p>
+    </div>
+    <div class="marquee" id="marquee">
+      <div class="mq-track" id="mqTrack"></div>
+    </div>
+    <button class="mq-toggle" id="mqToggle" type="button" aria-pressed="false">Pause</button>
+  </section>
+
+  <!-- OFF THE COURT (well, on it) -->
+  <section class="section" id="off-court" data-bot="offcourt" aria-labelledby="oc-h">
+    <div class="section-head">
+      <h2 id="oc-h"><span class="h-anchor">Off the court</span></h2>
+      <p class="section-sub">Captain first, coder second. Take a shot.</p>
+    </div>
+    <div class="offcourt">
+      <div class="pcard" id="anchor-jersey">
+        <div class="pc-top"><span class="pc-num">C</span><span class="pc-pos">Captain</span></div>
+        <svg class="pc-ball" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10.5"/><path d="M1.5 12h21M12 1.5v21M4.6 4.6c3.6 3 3.6 11.8 0 14.8M19.4 4.6c-3.6 3-3.6 11.8 0 14.8"/></svg>
+        <p class="pc-name">Oshiya Brahmbhatt</p>
+        <ul class="pc-stats">
+          <li><b>Sports Captain</b><span>Billabong High International School</span></li>
+          <li><b>National level</b><span>Basketball, India</span></li>
+          <li><b>Ontario Scholar</b><span>Canada</span></li>
+        </ul>
+      </div>
+      <div class="game-wrap">
+        <div class="game" id="game" tabindex="0" role="application" aria-roledescription="mini game" aria-label="Free-throw game. Hold Space or press and hold, then release to shoot. Release in the green zone for a swish.">
+          <canvas id="gameCanvas" width="640" height="400" aria-hidden="true"></canvas>
+          <div class="g-hud"><span>Score <b id="gScore">0</b></span><span>Streak <b id="gStreak">0</b></span><span>Best <b id="gBest">0</b></span></div>
+          <p class="g-hint" id="gHint">Hold, then release in the green.</p>
+        </div>
+        <p class="sr-only" id="gLive" aria-live="polite"></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="section contact" id="contact" data-bot="contact" aria-labelledby="ct-h">
+    <svg class="court-art court-center small" viewBox="0 0 600 600" aria-hidden="true"><circle cx="300" cy="300" r="290"/><circle cx="300" cy="300" r="120"/></svg>
+    <h2 id="ct-h"><span class="h-anchor">You made it to the bottom of the page. She makes it to the top of shortlists.</span></h2>
+    <p class="contact-line">Co-op, internship or new grad: the inbox is open.</p>
+    <div class="email-row">
+      <a class="email-text" href="mailto:oshiya0404@gmail.com">oshiya0404@gmail.com</a>
+      <button class="copy-btn" id="copyEmail" type="button">Copy</button>
+    </div>
+    <div class="hero-actions center">
+      <a class="btn btn-primary" id="anchor-contact" href="mailto:oshiya0404@gmail.com">Email Oshiya</a>
+      <a class="btn" href="https://mail.google.com/mail/?view=cm&amp;to=oshiya0404@gmail.com" target="_blank" rel="noopener">Open in Gmail</a>
+      <a class="btn" href="https://www.linkedin.com/in/oshiya/" target="_blank" rel="noopener">LinkedIn</a>
+    </div>
   </section>
 </main>
 
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
 <footer class="foot">
-  <p>Oshiya Brahmbhatt, Toronto</p>
-  <p><a href="https://github.com/oshiya0404" rel="noopener">GitHub</a> <a href="https://www.linkedin.com/in/oshiya/" rel="noopener">LinkedIn</a></p>
+  <p>© 2026 Oshiya Brahmbhatt. Built in Toronto, between classes.</p>
 </footer>
+
+<!-- Shared modal: projects and clubs -->
+<dialog class="modal" id="modal" aria-labelledby="modalTitle">
+  <div class="modal-inner">
+    <button class="modal-close" type="button" data-close aria-label="Close">×</button>
+    <div id="modalBody"></div>
+  </div>
+</dialog>
+
+<!-- Lightbox: design gallery -->
+<dialog class="modal lightbox" id="lightbox" aria-label="Design viewer">
+  <div class="lb-inner">
+    <button class="modal-close" type="button" data-close aria-label="Close">×</button>
+    <figure class="lb-fig">
+      <img id="lbImg" alt="">
+      <figcaption id="lbCap"></figcaption>
+    </figure>
+    <button class="lb-nav lb-prev" type="button" id="lbPrev" aria-label="Previous design">‹</button>
+    <button class="lb-nav lb-next" type="button" id="lbNext" aria-label="Next design">›</button>
+  </div>
+</dialog>
+
+<!-- O-bot guide -->
+<aside class="obot" id="obot" aria-label="O-bot, the site guide">
+  <div class="bubble" id="obotBubble"><p id="obotLine" aria-live="polite">That's her. The real one. I'm the budget edition.</p></div>
+  <button class="obot-body" id="obotBtn" type="button" aria-label="O-bot: tap for another line">
+    <svg viewBox="0 0 120 210" aria-hidden="true">
+      <g class="ob-legs">
+        <g class="ob-leg ob-leg-l"><rect class="ob-metal" x="44" y="148" width="11" height="40" rx="5"/><rect class="ob-shoe" x="38" y="184" width="20" height="10" rx="5"/></g>
+        <g class="ob-leg ob-leg-r"><rect class="ob-metal" x="65" y="148" width="11" height="40" rx="5"/><rect class="ob-shoe" x="62" y="184" width="20" height="10" rx="5"/></g>
+      </g>
+      <path class="ob-hair" d="M22 52c0-22 16-32 38-32s38 10 38 32v62c-6 8-12 10-16 8V58H38v64c-4 2-10 0-16-8z"/>
+      <g class="ob-arm ob-arm-l" id="armL"><rect class="ob-sleeve" x="16" y="90" width="14" height="40" rx="7"/><circle class="ob-metal" cx="23" cy="134" r="6"/></g>
+      <g class="ob-arm ob-arm-r" id="armR"><rect class="ob-sleeve" x="90" y="90" width="14" height="40" rx="7"/><circle class="ob-metal" cx="97" cy="134" r="6"/></g>
+      <path class="ob-jacket" d="M30 84h60l6 68H24z"/>
+      <path class="ob-shirt" d="M50 84h20l-10 30z"/>
+      <path class="ob-lapel" d="M50 84l10 30-16-10zM70 84l-10 30 16-10z"/>
+      <circle class="ob-btn" cx="60" cy="126" r="2.5"/><circle class="ob-btn" cx="60" cy="138" r="2.5"/>
+      <line class="ob-ant" x1="60" y1="22" x2="60" y2="8"/><circle class="ob-ant-tip" cx="60" cy="7" r="5"/>
+      <rect class="ob-head" x="30" y="26" width="60" height="52" rx="18"/>
+      <rect class="ob-screen" x="38" y="36" width="44" height="30" rx="11"/>
+      <g class="ob-eyes"><ellipse cx="51" cy="50" rx="4" ry="5"/><ellipse cx="69" cy="50" rx="4" ry="5"/></g>
+      <path class="ob-smile" d="M53 58q7 5 14 0"/>
+      <path class="ob-hair-front" d="M32 40c6-14 20-18 28-18-6 6-10 12-28 18zM88 40c-6-14-20-18-28-18 6 6 10 12 28 18z"/>
+    </svg>
+  </button>
+  <button class="obot-close" id="obotClose" type="button" aria-label="Hide O-bot">×</button>
+</aside>
+<button class="obot-return" id="obotReturn" type="button" hidden>Bring back O-bot</button>
+
+<!-- Court cat -->
+<div class="cat-lane" id="catLane" aria-hidden="true">
+  <svg class="yarn-thread" id="yarnThread" preserveAspectRatio="none"><path id="yarnPath" d=""/></svg>
+  <div class="yarn" id="yarn"><svg viewBox="0 0 20 20"><circle cx="10" cy="10" r="9"/><path d="M3 7q7 3 14-1M2 11q8 4 16-1M5 16q5-6 10-12"/></svg></div>
+  <div class="cat-ball" id="catBall"></div>
+  <div class="cat" id="cat">
+    <span class="cat-say" id="catSay">mrrp</span>
+    <span class="cat-z"><i>z</i><i>z</i><i>z</i></span>
+    <svg viewBox="0 0 90 56">
+      <g class="cat-flip">
+        <path class="cat-tail" d="M14 30c-10-4-10-18 0-20"/>
+        <g class="cat-legs">
+          <rect class="cat-fill leg l1" x="20" y="36" width="5" height="13" rx="2.5"/>
+          <rect class="cat-fill leg l2" x="29" y="36" width="5" height="13" rx="2.5"/>
+          <rect class="cat-fill leg l3" x="47" y="36" width="5" height="13" rx="2.5"/>
+          <rect class="cat-fill leg l4 paw" x="55" y="36" width="5" height="13" rx="2.5"/>
+        </g>
+        <ellipse class="cat-fill cat-body" cx="38" cy="32" rx="23" ry="11"/>
+        <g class="cat-head">
+          <circle class="cat-fill" cx="63" cy="23" r="10.5"/>
+          <path class="cat-fill" d="M55 16l2-11 7 8zM67 13l5-9 2 11z"/>
+          <g class="cat-eyes"><circle class="cat-eye" cx="66" cy="22" r="1.7"/><circle class="cat-eye" cx="70.5" cy="22" r="1.7"/></g>
+          <path class="cat-sleep" d="M64 23h4M69 23h4"/>
+          <ellipse class="cat-mouth" cx="69" cy="28" rx="2" ry="0"/>
+        </g>
+      </g>
+    </svg>
+  </div>
+</div>
 
 <script src="script.js"></script>
 </body>
