@@ -560,6 +560,20 @@
       // For section titles, stand clear of the whole heading block (title + subtitle).
       var head = el.closest('.section-head'), clearRight = r.right;
       if (head) { var sub = head.querySelector('.section-sub'); clearRight = Math.max(r.right, sub ? sub.getBoundingClientRect().right : 0); }
+      if (current === 'hero' && vw - clearRight < BW + gap + 16) {
+        // Not enough room right of the photo: perch on its lower-right edge so we never cover the intro text.
+        x = Math.min(vw - BW - 8, r.right - BW * .55); side = 'left';
+        var yH = Math.max(navH + 110, Math.min(vh - BH - 8, r.bottom - BH * .7));
+        var dH = Math.hypot(x - pos.x, yH - pos.y); pos = { x: x, y: yH };
+        wrap.style.transform = 'translate(' + Math.round(x) + 'px,' + Math.round(yH) + 'px)';
+        wrap.classList.add('flip-bubble');
+        var sc = BW / 120, sxL = x + 23 * sc, syL = yH + 92 * sc;
+        var aL = Math.atan2((r.top + r.height * .45) - syL, (r.left + r.width * .5) - sxL) * 180 / Math.PI - 90;
+        aL = Math.max(20, Math.min(170, aL < -180 ? aL + 360 : aL));
+        armL.style.transform = 'rotate(' + aL.toFixed(1) + 'deg)'; armR.style.transform = '';
+        if (moved && dH > 60) walk(dH);
+        return;
+      }
       if (PREFER[current] === 'left' && r.left >= BW + gap + 16) { x = r.left - BW - gap; side = 'left'; }
       else if (vw - clearRight >= BW + gap + 16) { x = clearRight + gap; side = 'right'; }
       else if (r.left >= BW + gap + 16) { x = r.left - BW - gap; side = 'left'; }
