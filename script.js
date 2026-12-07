@@ -321,8 +321,8 @@
       hi: ['Co-leads ambassadors at large events like Fall Campus Day', 'Bridges communication between organizers and volunteers', 'Featured in Lassonde\'s lab photoshoot for the school website'] },
     { id: 'steelbridge', name: 'YorkU Steel Bridge', role: 'Community & Outreach Officer', years: 'Sep 2025 – now', color: '#b8860b',
       photos: [['club-steelbridge-1.jpg', 'The YorkU Steel Bridge 2025–26 team on a staircase'], ['design-steelbridge-1.jpg', 'Community and Outreach Officers announcement post'], ['design-steelbridge-4.jpg', 'Member spotlight post featuring Oshiya in a hard hat']],
-      desc: 'Outreach and social posts for the Lassonde steel bridge team.',
-      hi: ['Designs the team\'s Instagram posts: announcements, spotlights and teasers', 'Handles community and outreach for the 2025–26 team'] },
+      desc: 'Runs communications, outreach and events for a multidisciplinary team preparing for national competition.',
+      hi: ['Coordinated 5+ events, contributing to a 25% increase in participation', 'Designs the team\'s Instagram posts: announcements, spotlights and teasers'] },
     { id: 'aws', name: 'AWS Cloud Club at York', role: 'Senior Advisor & Event Management Lead', years: 'Sep 2025 – now', color: '#232f3e', logo: 'logo-aws.png',
       photos: [['club-aws-1.jpg', 'AWS Cloud Club post introducing the Events and Onsite Support team, with Oshiya at the top'], ['club-aws-2.jpg', 'AWS Student Builder Group Core Team Member badge']],
       desc: 'Plans and runs the club\'s technical events.',
@@ -330,11 +330,11 @@
     { id: 'orientation', name: 'Lassonde Orientation (Week Zero)', role: 'Vice Chair Promotions', years: 'May – Sep 2024', color: '#7a2a8c',
       photos: [['club-orientation-1.jpg', 'Orientation leaders in Week Zero jerseys with balloons outside a Lassonde building'], ['club-orientation-2.jpg', 'Car Smash flashback post with event photos'], ['club-orientation-3.jpg', 'Meet the Events: Car Smash post']],
       desc: 'Ran promotions and socials for orientation week. Before that: Frosh Executive and Captain (2022–23).',
-      hi: ['Led a team of about 80 leaders', 'About 200 tickets, sold out', 'Designed the promo posters and social posts'] },
-    { id: 'ica', name: 'Indian Culture Association', role: 'Events Director', years: 'Sep 2023 – Apr 2025', color: '#d9480f',
-      photos: [['club-ica-1.jpg', 'Oshiya holding an award at the YFS Cultural Fashion Show']],
-      desc: 'Planned and led cultural events on and off campus.',
-      hi: ['Ran large and small events, from themes and collaborations to budgets', 'Led associates and volunteers and delegated on event days', 'Took home an award at the YFS Cultural Fashion Show'] },
+      hi: ['Led a 15+ member promotions team across 10+ orientation events', 'Coordinated with 90+ student leaders', 'Campaigns drove 200+ sold-out tickets and $10,000+ in revenue', 'Designed the promo posters and social posts'] },
+    { id: 'ica', name: 'Indian Cultural Association', role: 'Events Director', years: 'Sep 2023 – Apr 2025', color: '#d9480f',
+      photos: [['club-ica-1.jpg', 'Oshiya holding the first-place award from the YFS Cultural Fashion Show']],
+      desc: 'Planned and ran cultural events on and off campus.',
+      hi: ['Ran 20+ events in one year: vendors, catering, cross-club collaborations and event-day operations', 'Led the association\'s first-place fashion show: participants, rehearsals and performances', 'MC\'d major events'] },
     { id: 'yec', name: 'York Engineering Competition', role: 'Webmaster & Programming Lead', years: 'Jul 2023 – Apr 2024', color: '#7b1f4b',
       photos: [['club-yec-1.jpg', 'Cover of the 2023 YEC Programming Rulebook she designed'], ['club-yec-2.jpg', 'Teams working around a laptop during the competition'], ['club-yec-3.jpg', 'Competitors building on the floor during a build session'], ['club-yec-4.jpg', 'Oshiya helping a competitor at a laptop']],
       desc: 'Ran the website and the programming competition.',
@@ -386,7 +386,7 @@
       swipe(car, function () { go(i + 1); }, function () { go(i - 1); });
       go(0);
     });
-    bot.react({ lassonde: 'Yes, that\'s her in the cleanroom. Hair net and all.', steelbridge: 'Civil engineers, a bridge, and her posts holding it all together.', aws: 'Cloud club. I\'m mostly cloud too. And batteries.', orientation: 'Eighty leaders. I can\'t even lead my own antenna.', ica: 'Event director with a trophy. Inevitable, honestly.', yec: 'She wrote the rulebook. Literally.', unhack: '900 hackers. One calm mentor.', unicef: 'Promoted to team leader in one summer. Classic.' }[c.id]);
+    bot.react({ lassonde: 'Yes, that\'s her in the cleanroom. Hair net and all.', steelbridge: 'Civil engineers, a bridge, and her posts holding it all together.', aws: 'Cloud club. I\'m mostly cloud too. And batteries.', orientation: 'Ninety-plus leaders. I can\'t even lead my own antenna.', ica: 'First place. Twenty events. Zero chill.', yec: 'She wrote the rulebook. Literally.', unhack: '900 hackers. One calm mentor.', unicef: 'Promoted to team leader in one summer. Classic.' }[c.id]);
   }
   function swipe(el, onLeft, onRight) {
     var x0 = null;
