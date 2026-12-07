@@ -244,6 +244,34 @@ main { position: relative; z-index: 1; }
 .ptile-next:hover { transform: none; border-color: var(--line); }
 .ptile-next .ptile-viz { background: transparent; display: grid; place-items: center; }
 .viz-next svg { width: 70%; max-width: 240px; }
+
+/* Northfold tile: room bars + live price tape */
+.viz-nf { display: grid; grid-template-columns: 1.25fr 1fr; gap: 14px; align-content: center; }
+.nf-panel { display: flex; flex-direction: column; gap: 10px; background: var(--surface); border: 1.5px solid var(--line); border-radius: var(--radius-md); padding: 14px 16px; }
+.nf-h { font-size: 12px; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; color: var(--ink-soft); }
+.nf-room { display: grid; grid-template-columns: 44px 1fr; align-items: center; gap: 10px; font-size: 13px; font-weight: 700; }
+.nf-track { height: 10px; border-radius: 999px; background: var(--surface-2); overflow: hidden; }
+.nf-fill { display: block; height: 100%; border-radius: inherit; transform-origin: left; animation: nfGrow 4.8s ease-in-out infinite both; }
+.nf-fill.f1 { width: 72%; background: var(--dot-1); }
+.nf-fill.f2 { width: 46%; background: var(--dot-4); animation-delay: .25s; }
+.nf-fill.f3 { width: 88%; background: var(--dot-3); animation-delay: .5s; }
+@keyframes nfGrow { 0% { transform: scaleX(0); } 35%, 85% { transform: scaleX(1); } 100% { transform: scaleX(0); } }
+.nf-warn { font-size: 12px; font-weight: 600; color: var(--dot-2); }
+.nf-tick { display: flex; justify-content: space-between; align-items: center; font-size: 14px; padding: 4px 8px; border-radius: 8px; }
+.nf-tick b { font-weight: 800; }
+.nf-tick i { font-style: normal; font-weight: 700; font-variant-numeric: tabular-nums; }
+.nf-tick.t1 i, .nf-tick.t3 i, .nf-tick.t4 i { color: var(--dot-4); }
+.nf-tick.t2 i { color: var(--dot-2); }
+.nf-tick.t1, .nf-tick.t3, .nf-tick.t4 { animation: nfUp 3.2s ease-in-out infinite; }
+.nf-tick.t2 { animation: nfDown 3.2s ease-in-out infinite 1.1s; }
+.nf-tick.t3 { animation-delay: 1.9s; } .nf-tick.t4 { animation-delay: 2.6s; }
+@keyframes nfUp { 0%, 12%, 100% { background: transparent; } 4% { background: color-mix(in srgb, var(--dot-4) 22%, transparent); } }
+@keyframes nfDown { 0%, 12%, 100% { background: transparent; } 4% { background: color-mix(in srgb, var(--dot-2) 22%, transparent); } }
+.nf-shots { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin: 18px 0; }
+.nf-shot { margin: 0; }
+.nf-shot img { width: 100%; height: 180px; object-fit: cover; object-position: top; border-radius: var(--radius-md); border: 1.5px solid var(--line); display: block; }
+.nf-shot figcaption { font-size: 13px; color: var(--ink-soft); margin-top: 4px; }
+@media (max-width: 640px) { .viz-nf { grid-template-columns: 1fr; } .nf-shots { grid-template-columns: 1fr; } }
 .nx-arc { fill: none; stroke: var(--court); stroke-width: 3; }
 [data-theme="light"] .nx-arc { stroke: var(--primary); stroke-opacity: .35; }
 .nx-path { fill: none; stroke: var(--ink-soft); stroke-width: 2; stroke-dasharray: 5 6; animation: dashMove 1.2s linear infinite; }

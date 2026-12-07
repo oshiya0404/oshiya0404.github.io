@@ -219,6 +219,28 @@
 
   /* ---------- Project case studies ---------- */
   var PROJECTS = {
+    nf: function () {
+      function shot(src, alt) { return '<figure class="nf-shot"><img src="' + src + '" alt="' + alt + '" loading="lazy"><figcaption>' + alt + '</figcaption></figure>'; }
+      return '<p class="m-tag">Solo build · Go · SQLite · vanilla JS</p>' +
+        '<h3 class="m-title" id="modalTitle">Northfold</h3>' +
+        '<div class="stats"><div class="stat"><b>~1,150/s</b><span>requests in a load test, 0 errors</span></div><div class="stat"><b>144</b><span>tests, 81% coverage</span></div><div class="stat"><b>$0</b><span>created or lost under concurrency stress</span></div></div>' +
+        '<div class="m-grid">' +
+          '<div><h4>The gap</h4><p>Contribution room belongs to you, not your bank, but each app only sees its own deposits. Go over and the CRA charges 1% of the excess every month. Northfold combines deposits from every institution and applies the CRA rules itself.</p></div>' +
+          '<div><h4>What it does</h4><p>Room for TFSA, FHSA and RRSP with real CRA rules, a "Can I deposit this?" check, and a "where should my next dollar go?" ranking. Plus live market prices, a watchlist, stock charts and paper trading with $100,000 of practice money.</p></div>' +
+          '<div><h4>How it\'s built</h4><p>Go standard library with SQLite, numbered migrations and money in integer cents. Market data sits behind a Provider interface, and one shared price hub streams quotes to every viewer over Server-Sent Events. CI runs gofmt, vet and race-detector tests.</p></div>' +
+          '<div><h4>Built like a bank</h4><p>A double-entry ledger, limit orders filled by a background matcher, idempotency keys so retries can\'t double-buy, and money checks done inside single SQL statements. Passwords use salted PBKDF2 (600,000 rounds), with rate limiting on logins and resets.</p></div>' +
+        '</div>' +
+        '<div class="m-sec"><h4>Measured</h4><div class="table-wrap"><table class="rtable"><tbody>' +
+          '<tr><td>Place an order (full transaction + ledger entry)</td><td>p50 21 ms · p95 48 ms</td></tr>' +
+          '<tr><td>50 simultaneous $3,000 buys against $100,000</td><td>exactly 33 filled, 17 refused</td></tr>' +
+          '<tr><td>10 simultaneous retries of one order</td><td>1 order placed</td></tr>' +
+          '<tr><td>500 viewers on one stock for 1 s</td><td>20 data calls instead of ~10,000</td></tr>' +
+          '<tr><td>CRA rules</td><td>10,000 random histories + fuzzing vs a reference</td></tr>' +
+        '</tbody></table></div></div>' +
+        '<div class="nf-shots">' + shot('nf-dashboard.jpg', 'Room dashboard') + shot('nf-stock.jpg', 'Stock page with live chart and buy ticket') + shot('nf-portfolio.jpg', 'Paper-trading portfolio') + shot('nf-check.jpg', '"Can I deposit this?" and next-dollar suggestion') + '</div>' +
+        chips(['Go', 'SQLite', 'REST', 'Server-Sent Events', 'Concurrency', 'Security', 'GitHub Actions', 'JavaScript']) +
+        '<div class="m-links"><a class="btn btn-primary" href="https://github.com/oshiya0404/northfold" target="_blank" rel="noopener">View on GitHub</a><a class="btn" href="https://github.com/oshiya0404/northfold/blob/main/docs/DESIGN.md" target="_blank" rel="noopener">Design notes</a></div>';
+    },
     ml: function () {
       var maxSig = 0.5;
       return '<p class="m-tag">EECS 3404 · team of 5 · Python</p>' +
@@ -287,7 +309,7 @@
     b.addEventListener('click', function () {
       var k = b.getAttribute('data-proj');
       openModal(PROJECTS[k]());
-      bot.react({ ml: 'Spoiler: the simplest model won. Very on brand.', ww: 'She built the bouncer. No token, no cart.', pp: 'Camera or gallery. Either way, a good angle.' }[k]);
+      bot.react({ nf: 'Her ledger balances to the cent. My battery percentage does not.', ml: 'Spoiler: the simplest model won. Very on brand.', ww: 'She built the bouncer. No token, no cart.', pp: 'Camera or gallery. Either way, a good angle.' }[k]);
     });
   });
 
