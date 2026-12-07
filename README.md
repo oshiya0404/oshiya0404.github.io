@@ -23,7 +23,7 @@ It's a static site (plain HTML, CSS and JavaScript) with no build step. Every fi
 ## Common updates
 
 - **Swap the main photo:** upload a new image named `hero.jpg`, replacing the old one.
-- **Add your resume:** upload `resume.pdf`. The Resume button already links to it.
+- **Update your resume:** replace `Oshiya_Brahmbhatt_Master_Resume.pdf` with the new PDF (same file name). The hero's "Master resume" button links to it.
 - **Add a design to the strip:** upload the image (e.g. `design-newposter.jpg`), then add a line to `DESIGNS` in `script.js`:
   `{ src: 'design-newposter.jpg', title: 'Poster name', cap: 'What it was for, which club' },`
 - **Add a photo to a club:** upload it (e.g. `club-unhack-1.jpg`), then put it in that club's `photos` list in `script.js` (UNHack and UNICEF still show placeholders).
