@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <!-- Generic charity icon: a heart held in two open hands -->
+  <path d="M60 50c-5-9-20-9-20 3 0 9 12 16 20 23 8-7 20-14 20-23 0-12-15-12-20-3z" fill="#e8475b" stroke="#1b1f1d" stroke-width="3.5"/>
+  <path d="M14 70c6 0 12 4 17 9l11 11c3 3 8 4 12 4h6" stroke="#1b1f1d" stroke-width="4"/>
+  <path d="M106 70c-6 0-12 4-17 9L78 90c-3 3-8 4-12 4h-6" stroke="#1b1f1d" stroke-width="4"/>
+  <path d="M14 70v28M106 70v28" stroke="#1c9ad6" stroke-width="6"/>
+</svg>

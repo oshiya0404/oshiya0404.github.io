@@ -324,7 +324,7 @@
       desc: 'Outreach and social posts for the Lassonde steel bridge team.',
       hi: ['Designs the team\'s Instagram posts: announcements, spotlights and teasers', 'Handles community and outreach for the 2025–26 team'] },
     { id: 'aws', name: 'AWS Cloud Club at York', role: 'Senior Advisor & Event Management Lead', years: 'Sep 2025 – now', color: '#232f3e', logo: 'logo-aws.png',
-      photos: [['club-aws-1.jpg', 'Oshiya helping a student at a laptop']],
+      photos: [['club-aws-1.jpg', 'AWS Cloud Club post introducing the Events and Onsite Support team, with Oshiya at the top']],
       desc: 'Plans and runs the club\'s technical events.',
       hi: ['Led 6–7 hands-on workshops for 100+ students', 'Topics: AWS (S3, IAM), Git and GitHub, CI/CD, backend', 'Earned the AWS Student Builder Group Core Team badge'] },
     { id: 'orientation', name: 'Lassonde Orientation (Week Zero)', role: 'Vice Chair Promotions', years: 'May – Sep 2024', color: '#7a2a8c',
@@ -336,14 +336,14 @@
       desc: 'Planned and led cultural events on and off campus.',
       hi: ['Ran large and small events, from themes and collaborations to budgets', 'Led associates and volunteers and delegated on event days', 'Took home an award at the YFS Cultural Fashion Show'] },
     { id: 'yec', name: 'York Engineering Competition', role: 'Webmaster & Programming Lead', years: 'Jul 2023 – Apr 2024', color: '#7b1f4b',
-      photos: [['club-yec-1.jpg', 'Cover of the 2023 YEC Programming Rulebook she designed'], ['club-yec-2.jpg', 'Teams working around a laptop during the competition'], ['club-yec-3.jpg', 'Competitors building on the floor during a build session']],
+      photos: [['club-yec-1.jpg', 'Cover of the 2023 YEC Programming Rulebook she designed'], ['club-yec-2.jpg', 'Teams working around a laptop during the competition'], ['club-yec-3.jpg', 'Competitors building on the floor during a build session'], ['club-yec-4.jpg', 'Oshiya helping a competitor at a laptop']],
       desc: 'Ran the website and the programming competition.',
       hi: ['Designed the programming challenge, schedule and the 2023 rulebook', 'Sent the winners on to the Ontario Engineering Competition', 'Judged other YEC competitions'] },
-    { id: 'unhack', name: 'UNHack', role: 'Mentor', years: 'Oct – Nov 2025', color: '#1a73e8',
+    { id: 'unhack', name: 'UNHack', role: 'Mentor', years: 'Oct – Nov 2025', color: '#1a73e8', logo: 'icon-hackathon.svg',
       photos: [['', 'UNHack hackathon']], // add a photo: ['club-unhack-1.jpg', 'description']
       desc: 'Mentored teams across rotating shifts at a 900+ participant hackathon.',
       hi: ['Helped teams with software design, debugging and rapid prototyping', 'Coached architecture choices ahead of final demos'] },
-    { id: 'unicef', name: 'UNICEF & Plan International', role: 'Fundraising Ambassador', years: 'May – Aug 2022', color: '#1c9ad6',
+    { id: 'unicef', name: 'UNICEF & Plan International', role: 'Fundraising Ambassador', years: 'May – Aug 2022', color: '#1c9ad6', logo: 'icon-giving.svg',
       photos: [['', 'Fundraising for UNICEF and Plan International']], // add a photo: ['club-unicef-1.jpg', 'description']
       desc: 'Field fundraising for UNICEF and Plan International (via World Wide Acquisitions).',
       hi: ['Promoted to team leader', 'Earned top rankings (Spades and Blue Diamond)'] }

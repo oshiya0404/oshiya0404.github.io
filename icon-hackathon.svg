@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <!-- Generic hackathon icon: a laptop with code brackets and a spark -->
+  <rect x="24" y="30" width="72" height="48" rx="6" fill="#eef4ff" stroke="#1b1f1d" stroke-width="4"/>
+  <path d="M14 86h92l-6 8H20z" fill="#1a73e8" stroke="#1b1f1d" stroke-width="4"/>
+  <path d="M50 46l-9 8 9 8M70 46l9 8-9 8" stroke="#1a73e8" stroke-width="4.5"/>
+  <path d="M63 42l-6 24" stroke="#1b1f1d" stroke-width="3.5"/>
+  <path d="M98 14v10M93 19h10" stroke="#f9ab00" stroke-width="4"/>
+</svg>

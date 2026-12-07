@@ -10,13 +10,13 @@
 
 /* Dark: night game. True black, vivid Google/Shopify-style accents. */
 [data-theme="dark"] {
-  --bg: #050505;
-  --floor: #0b0b0c;
-  --surface: #101012;
-  --surface-2: #19191c;
+  --bg: #000000;
+  --floor: #000000;
+  --surface: #000000;
+  --surface-2: #0d0d0d;
   --ink: #ffffff;
   --ink-soft: #c8cad0;
-  --line: rgba(255, 255, 255, .16);
+  --line: rgba(255, 255, 255, .22);
   --court: rgba(255, 255, 255, .13);
   --primary: #1bd47a;
   --primary-ink: #00170b;
@@ -361,6 +361,7 @@ main { position: relative; z-index: 1; }
 .car-track { display: flex; height: 100%; transition: transform .4s ease; }
 .car-slide { flex: 0 0 100%; height: 100%; position: relative; }
 .car-slide img { width: 100%; height: 100%; object-fit: cover; }
+.club-cover .ph-logo img, .car-slide .ph-logo img, .slot .ph-logo img { width: 52%; height: 52%; object-fit: contain; }
 .car-btn { position: absolute; top: 50%; transform: translateY(-50%); width: 40px; height: 40px; border-radius: 50%; border: 0; background: rgba(0,0,0,.55); color: #fff; font-size: 24px; cursor: pointer; }
 .car-prev { left: 10px; } .car-next { right: 10px; }
 .car-dots { position: absolute; bottom: 10px; left: 0; right: 0; display: flex; justify-content: center; gap: 6px; }
