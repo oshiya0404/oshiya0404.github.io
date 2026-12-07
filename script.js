@@ -264,16 +264,16 @@
         '<div class="m-links"><a class="btn btn-primary" href="https://github.com/oshiya0404/lung-cancer-risk-prediction" target="_blank" rel="noopener">View on GitHub</a></div>';
     },
     ww: function () {
-      return '<p class="m-tag">EECS 4413 · team of 4 · Node.js</p>' +
+      return '<p class="m-tag">EECS 4413 · team of 4 · React · Node.js · SQLite</p>' +
         '<h3 class="m-title" id="modalTitle">WattWheels</h3>' +
         '<div class="stats"><div class="stat"><b>JWT</b><span>auth she built</span></div><div class="stat"><b>6</b><span>API modules</span></div><div class="stat"><b>20</b><span>Postman test cases</span></div></div>' +
         '<div class="m-grid">' +
           '<div><h4>The product</h4><p>A full-stack e-commerce store for electric vehicles: catalog with search, cart, checkout, orders, reviews and an admin dashboard.</p></div>' +
-          '<div><h4>Her part</h4><p>Authentication and user management: registration, login and JWT tokens, plus the middleware that guards every cart and order request. She also merged and integrated the team\'s modules.</p></div>' +
-          '<div><h4>How it\'s built</h4><p>Node and Express on an MVC structure with a REST API (/users, /products, /cart, /orders, /reviews, /health), and a JavaScript frontend that talks to it.</p></div>' +
+          '<div><h4>Her part</h4><p>Authentication and user management: validated registration and login, bcrypt-hashed passwords that never leave the API, 24-hour JWTs, and role-based middleware guarding cart, order and admin routes. Plus the React login, register and profile pages, and merging the team\'s modules.</p></div>' +
+          '<div><h4>How it\'s built</h4><p>A React 18 frontend (React Router, Webpack) talking to a Node and Express REST API in an MVC structure, with SQLite behind data-access objects. Deploy config for Render.</p></div>' +
           '<div><h4>Tested</h4><p>A Postman collection of 20 cases covers health, auth, products, cart, orders and reviews.</p></div>' +
         '</div>' +
-        chips(['Node.js', 'Express', 'REST', 'JWT', 'MVC', 'Postman']) +
+        chips(['React', 'Node.js', 'Express', 'SQLite', 'JWT', 'bcrypt', 'REST', 'MVC', 'Postman']) +
         '<div class="m-links"><a class="btn btn-primary" href="https://github.com/oshiya0404/WattWheels" target="_blank" rel="noopener">View on GitHub</a></div>';
     },
     pp: function () {
