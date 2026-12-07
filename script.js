@@ -324,7 +324,7 @@
       desc: 'Outreach and social posts for the Lassonde steel bridge team.',
       hi: ['Designs the team\'s Instagram posts: announcements, spotlights and teasers', 'Handles community and outreach for the 2025–26 team'] },
     { id: 'aws', name: 'AWS Cloud Club at York', role: 'Senior Advisor & Event Management Lead', years: 'Sep 2025 – now', color: '#232f3e', logo: 'logo-aws.png',
-      photos: [['club-aws-1.jpg', 'AWS Cloud Club post introducing the Events and Onsite Support team, with Oshiya at the top']],
+      photos: [['club-aws-1.jpg', 'AWS Cloud Club post introducing the Events and Onsite Support team, with Oshiya at the top'], ['club-aws-2.jpg', 'AWS Student Builder Group Core Team Member badge']],
       desc: 'Plans and runs the club\'s technical events.',
       hi: ['Led 6–7 hands-on workshops for 100+ students', 'Topics: AWS (S3, IAM), Git and GitHub, CI/CD, backend', 'Earned the AWS Student Builder Group Core Team badge'] },
     { id: 'orientation', name: 'Lassonde Orientation (Week Zero)', role: 'Vice Chair Promotions', years: 'May – Sep 2024', color: '#7a2a8c',
